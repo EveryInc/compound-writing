@@ -1,6 +1,6 @@
 ---
 name: cw-reader
-description: Review copy as an intended reader encountering it for the first time, with no access to the writer's unstated context. Identify confusing language, missing setup, assumed knowledge, broken expectations, trust-eroding or off-putting moments, and points where the reader may stop. Use for cold reads, fresh-eyes reviews, first-time-reader perspectives, reader-journey checks, or feedback on what feels confusing, missing, alienating, or hard to follow.
+description: Cold-read copy as its intended first-time reader, without the writer's unstated context, to find what confuses, lacks setup, assumes knowledge, breaks expectations, erodes trust, alienates, is hard to follow, or makes readers stop. Use for cold reads, fresh-eyes reviews, first-time-reader perspectives, or reader-journey checks.
 ---
 
 # Reader
